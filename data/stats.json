@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T00:10:33.237148+00:00",
+  "generated_at": "2026-12-13T23:49:32.512855+00:00",
   "total": 5000,
-  "today": 160,
+  "today": 342,
   "critical": 393,
-  "high": 2330,
-  "medium": 1719,
-  "low": 199,
-  "unknown": 359,
+  "high": 2309,
+  "medium": 1760,
+  "low": 240,
+  "unknown": 298,
   "kev": 4
 }
